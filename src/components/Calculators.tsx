@@ -2567,8 +2567,6 @@ function SellerNetCalc({ importedPayoff }: { importedPayoff: number | null }) {
                 <ul style={{ fontSize: 10, color: "#DC2626", margin: 0, paddingLeft: 14, lineHeight: 1.5 }}>
                   <li>Home warranty / repair credits</li>
                   <li>Buyer inspection concessions (add manually)</li>
-                  <li>Escrow reserve refunds (received post-closing)</li>
-                  <li>State transfer taxes (varies by county)</li>
                 </ul>
               </div>
             </div>
