@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "3months": [
-    {
-      "date": "2026-09-17",
-      "conventional": 6.95,
-      "fha": 6.7,
-      "va": 6.45
-    },
     {
       "date": "2026-09-24",
       "conventional": 7.03,
@@ -78,15 +72,15 @@
       "conventional": 7.23,
       "fha": 6.98,
       "va": 6.73
+    },
+    {
+      "date": "2026-12-17",
+      "conventional": 7.15,
+      "fha": 6.9,
+      "va": 6.65
     }
   ],
   "6months": [
-    {
-      "date": "2026-06-18",
-      "conventional": 6.47,
-      "fha": 6.22,
-      "va": 5.97
-    },
     {
       "date": "2026-06-25",
       "conventional": 6.49,
@@ -236,6 +230,12 @@
       "conventional": 7.23,
       "fha": 6.98,
       "va": 6.73
+    },
+    {
+      "date": "2026-12-17",
+      "conventional": 7.15,
+      "fha": 6.9,
+      "va": 6.65
     }
   ],
   "1year": [
@@ -550,6 +550,12 @@
       "conventional": 7.23,
       "fha": 6.98,
       "va": 6.73
+    },
+    {
+      "date": "2026-12-17",
+      "conventional": 7.15,
+      "fha": 6.9,
+      "va": 6.65
     }
   ],
   "2years": [
@@ -1176,6 +1182,12 @@
       "conventional": 7.23,
       "fha": 6.98,
       "va": 6.73
+    },
+    {
+      "date": "2026-12-17",
+      "conventional": 7.15,
+      "fha": 6.9,
+      "va": 6.65
     }
   ]
 }
