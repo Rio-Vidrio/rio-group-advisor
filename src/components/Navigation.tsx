@@ -12,6 +12,7 @@ const tabs = [
   { id: "homeowner", label: "Existing Homeowner" },
   { id: "workhistory", label: "Work History" },
   { id: "selfemployed", label: "Business Owner" },
+  { id: "virtualtc", label: "Virtual TC" },
   { id: "calculators", label: "Calculators" },
   { id: "programs", label: "Programs" },
   { id: "rates", label: "Market Rates" },

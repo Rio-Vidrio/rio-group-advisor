@@ -12,6 +12,7 @@ import SettingsPanel from "@/components/SettingsPanel";
 import ExistingHomeowner from "@/components/ExistingHomeowner";
 import WorkHistory from "@/components/WorkHistory";
 import SelfEmployedWizard from "@/components/SelfEmployedWizard";
+import VirtualTC from "@/components/VirtualTC";
 import { fetchLiveRates, saveRates } from "@/lib/rateStore";
 
 export default function Home() {
@@ -42,6 +43,7 @@ export default function Home() {
             <div style={{ display: activeTab === "homeowner" ? "block" : "none" }}><ExistingHomeowner /></div>
             <div style={{ display: activeTab === "workhistory" ? "block" : "none" }}><WorkHistory /></div>
             <div style={{ display: activeTab === "selfemployed" ? "block" : "none" }}><SelfEmployedWizard onTabChange={setActiveTab} /></div>
+            <div style={{ display: activeTab === "virtualtc" ? "block" : "none" }}><VirtualTC /></div>
             <div style={{ display: activeTab === "settings" ? "block" : "none" }}><SettingsPanel /></div>
           </div>
         </main>
