@@ -1,4 +1,4 @@
-import "server-only";
+// Drizzle CLI loads this schema; runtime DB access remains guarded in index.ts.
 import {
   pgTable,
   text,
