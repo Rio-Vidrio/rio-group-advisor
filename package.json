@@ -4,19 +4,28 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "drizzle-kit push --config=drizzle.config.ts --force && next build",
+    "build:next": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "db:push": "drizzle-kit push --config=drizzle.config.ts",
+    "db:studio": "drizzle-kit studio --config=drizzle.config.ts"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
     "html2canvas": "^1.4.1",
+    "mcp-handler": "^2.6.0",
     "next": "14.2.35",
+    "postgres": "^4.3.0",
     "react": "^18",
     "react-dom": "^18",
     "react-to-print": "^3.3.0",
     "recharts": "^3.8.0",
-    "server-only": "^0.0.1"
+    "resend": "^6.50.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20",

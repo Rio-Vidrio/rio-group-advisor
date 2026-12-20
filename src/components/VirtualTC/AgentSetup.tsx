@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-const PLACEHOLDER_CONNECTOR_URL = "https://rio-group-advisor-prod.vercel.app/api/mcp?token=AGENT_TOKEN_HERE";
+const CONNECTOR_URL_TEMPLATE = (origin: string, token: string) =>
+  `${origin}/api/mcp?token=${token}`;
 
 const TEXT_TO_AGENTS = `Rio Group Virtual TC — one-time setup:
 
@@ -13,6 +14,11 @@ const TEXT_TO_AGENTS = `Rio Group Virtual TC — one-time setup:
 5. When you've entered a deal in rio-group-advisor-prod.vercel.app → Virtual TC, say to Claude: "Write my offer for deal #<id>."`;
 
 export default function AgentSetup() {
+  const [origin, setOrigin] = useState("https://rio-group-advisor-prod.vercel.app");
+  useEffect(() => {
+    if (typeof window !== "undefined") setOrigin(window.location.origin);
+  }, []);
+  const placeholderUrl = CONNECTOR_URL_TEMPLATE(origin, "AGENT_TOKEN_HERE");
   const [copied, setCopied] = useState<"url" | "text" | null>(null);
   const copy = (value: string, which: "url" | "text") => {
     void navigator.clipboard?.writeText(value);
@@ -48,11 +54,11 @@ export default function AgentSetup() {
         <div style={{ display: "flex", gap: "8px", alignItems: "stretch" }}>
           <input
             readOnly
-            value={PLACEHOLDER_CONNECTOR_URL}
+            value={placeholderUrl}
             style={{ flex: 1, padding: "10px 12px", borderRadius: "8px", border: "1px solid #E8E8E8", fontSize: "0.8125rem", color: "#4B4B4B", fontFamily: "ui-monospace, 'SF Mono', Menlo, monospace", background: "#FAF8F3" }}
           />
           <button
-            onClick={() => copy(PLACEHOLDER_CONNECTOR_URL, "url")}
+            onClick={() => copy(placeholderUrl, "url")}
             style={{ padding: "0 14px", borderRadius: "8px", background: "#C8202A", color: "#FFFFFF", border: "none", fontSize: "0.8125rem", fontWeight: 600, cursor: "pointer" }}
           >
             {copied === "url" ? "✓ Copied" : "Copy URL"}
